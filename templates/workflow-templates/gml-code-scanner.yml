@@ -31,7 +31,7 @@ jobs:
 
       # Set "path" if your GameMaker project (.yyp) isn't at the repository root.
       - name: Run GML Code Scanner
-        uses: Mackery6969/GML-Code-Scanner@v1
+        uses: Mackery6969/GML-Code-Scanner@v2
         with:
           # Pull requests fail on new errors in the lines they change; other runs only report.
           fail-on: ${{ github.event_name == 'pull_request' && 'error' || 'none' }}
