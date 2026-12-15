@@ -39,6 +39,6 @@ jobs:
       # For pull requests that update outdated extensions, give the job
       # contents: write and pull-requests: write.
       - name: Run GML Code Scanner
-        uses: Mackery6969/GML-Code-Scanner@eb807119afd6bc585005f21c3acb2a3d98aa2bbe # v1.0.2
+        uses: Mackery6969/GML-Code-Scanner@38c99e3529ecfc4a513d89c40ed10f9f26bdb37f # v2.1.0
         with:
           fail-on: none

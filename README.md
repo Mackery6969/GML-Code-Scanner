@@ -36,7 +36,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: Mackery6969/GML-Code-Scanner@v1
+      - uses: Mackery6969/GML-Code-Scanner@v2
 ```
 
 That's all. Like CodeQL's analysis step, the action uploads its results to **Security → Code scanning** itself, adds annotations to pull requests, and writes a summary to the job page. If your GameMaker project isn't at the repository root, add `with: path: MyGame`.
@@ -106,7 +106,7 @@ jobs:
             /datafiles/**/*.ini
             /datafiles/**/*.json
             /datafiles/**/*.txt
-      - uses: Mackery6969/GML-Code-Scanner@v1
+      - uses: Mackery6969/GML-Code-Scanner@v2
         id: scan
         with:
           upload: false
